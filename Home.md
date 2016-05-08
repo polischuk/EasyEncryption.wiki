@@ -4,4 +4,10 @@ Several encryption algorithms implemented in this project such as: AES, DES, Aes
 #Usage
 
 ##DES
-``var result = Aes.Encrypt(text, key, iv);``
+`var encryptString = Aes.Encrypt(text, key, iv);`
+
+`var result = Aes.Decrypt(encryptString, key, iv);`
+
+1. **text** - The text that you want to encrypt.
+1. **key** - Symmetric key that is used for encryption and decryption.
+1. **iv** - Initialization vector (IV) for the symmetric algorithm
