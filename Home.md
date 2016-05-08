@@ -2,7 +2,7 @@
 Several encryption algorithms implemented in this project such as: AES, DES, AesThenHmac
 
 #Usage
-
+All examples you can find [here](https://github.com/polischuk/Encryption/tree/master/Encryption.Tests/Algorithms)
 ##DES
 `var encryptString = Des.Encrypt(text, key, iv);`
 
