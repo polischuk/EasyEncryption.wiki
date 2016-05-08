@@ -37,3 +37,13 @@ var password = "12345";
 var encryptString = AesThenHmac.SimpleEncryptWithPassword(message, password);
 var result = AesThenHmac.SimpleDecryptWithPassword(encryptString, password);
 ```
+##MD5
+Calculate md5 hash from string
+```cs
+ var md5 = Encryption.Framework.Algorithms.MD5.CalculateMD5Hash(text);
+```
+Validate md5 
+```cs
+var md5Hash = "0cbc6611f5540bd0809a388dc95a615b";
+var result = Encryption.Framework.Algorithms.MD5.IsValidMD5(md5Hash);
+```
