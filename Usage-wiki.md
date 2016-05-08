@@ -1,5 +1,5 @@
 #Encryption
-Several encryption algorithms implemented in this project such as: AES, DES, AesThenHmac
+Several encryption algorithms implemented in this project such as: AES, DES, AesThenHmac, MD5
 
 #Usage
 All usage examples you can find in test project [here](https://github.com/polischuk/Encryption/tree/master/Encryption.Tests/Algorithms)
