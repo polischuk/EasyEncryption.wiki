@@ -4,4 +4,4 @@ Several encryption algorithms implemented in this project such as: AES, DES, Aes
 #Usage
 
 ##DES
-var result = Aes.Encrypt(text, key, iv);
+``var result = Aes.Encrypt(text, key, iv);``
