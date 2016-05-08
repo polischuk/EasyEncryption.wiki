@@ -22,3 +22,9 @@ All examples you can find [here](https://github.com/polischuk/Encryption/tree/ma
 1. **iv** - Initialization vector (IV) for the symmetric algorithm
 
 ##AESThenHmac
+Simple encrypt Example 
+`var message = "Test";`
+`var password = "IGwRDzLAr0BCQ6jvIGwRDzLAr0BCQ6jv";`
+`var authKey = "IGwRDzLAr0BCQ6jvIGwRDzLAr0BCQ6jv";`
+`var encryptByte = AesThenHmac.SimpleEncrypt(message, password, authKey);`
+`var result = AesThenHmac.SimpleDecrypt(encryptByte, password, authKey);`
