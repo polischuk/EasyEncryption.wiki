@@ -1,11 +1,11 @@
 #EasyEncryption
 Several encryption algorithms implemented in this library such as: AES, DES, AesThenHmac, MD5, SHA1, SHA256
 #Features
-* [DES](#DES)
-* [AES](#AES)
-* [AESThenHmac](#AESThenHmac)
-* [MD5](#MD5)
-* [SHA](#SHA)
+* [DES](#des)
+* [AES](#aes)
+* [AESThenHmac](#aesthenhmac)
+* [MD5](#md5)
+* [SHA](#sha)
 
 #Usage
 All usage examples you can find in test project [here](https://github.com/polischuk/EasyEncryption/tree/master/Encryption.Tests/Algorithms)
