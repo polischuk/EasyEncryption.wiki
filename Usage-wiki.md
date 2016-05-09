@@ -8,7 +8,10 @@ Several encryption algorithms implemented in this library such as: AES, DES, Aes
 * [SHA](#sha)
 
 #Usage
-All usage examples you can find in test project [here](https://github.com/polischuk/EasyEncryption/tree/master/Encryption.Tests/Algorithms)
+Install from the package manager console:
+
+    PM> Install-Package EasyEncryption
+
 ##DES
 ```cs
 var encryptString = EasyEncryption.Des.Encrypt(text, key, iv);
