@@ -1,18 +1,18 @@
-#EasyEncryption
+# EasyEncryption
 Several encryption algorithms implemented in this library such as: AES, DES, AesThenHmac, MD5, SHA1, SHA256
-#Features
+# Features
 * [DES](#des)
 * [AES](#aes)
 * [AESThenHmac](#aesthenhmac)
 * [MD5](#md5)
 * [SHA](#sha)
 
-#Usage
+# Usage
 Install from the package manager console:
 
     PM> Install-Package EasyEncryption
 
-##DES
+## DES
 ```cs
 var encryptString = EasyEncryption.Des.Encrypt(text, key, iv);
 var result = EasyEncryption.Des.Decrypt(encryptString, key, iv);
@@ -21,7 +21,7 @@ var result = EasyEncryption.Des.Decrypt(encryptString, key, iv);
 1. **key** - Symmetric key that is used for encryption and decryption.
 1. **iv** - Initialization vector (IV) for the symmetric algorithm
 
-##AES
+## AES
 ```cs
 var encryptString = EasyEncryption.Aes.Encrypt(text, key, iv);
 var result = EasyEncryption.Aes.Decrypt(encryptString, key, iv);
@@ -30,7 +30,7 @@ var result = EasyEncryption.Aes.Decrypt(encryptString, key, iv);
 1. **key** - Symmetric key that is used for encryption and decryption.
 1. **iv** - Initialization vector (IV) for the symmetric algorithm
 
-##AESThenHmac
+## AESThenHmac
 ### Simple encrypt and decrypt example 
 ```cs
 var message = "Test";
@@ -46,7 +46,7 @@ var password = "12345";
 var encryptString = EasyEncryption.AesThenHmac.SimpleEncryptWithPassword(message, password);
 var result = EasyEncryption.AesThenHmac.SimpleDecryptWithPassword(encryptString, password);
 ```
-##MD5
+## MD5
 Calculate md5 hash from string
 ```cs
  var md5 = EasyEncryption.MD5.CalculateMD5Hash(text);
@@ -56,14 +56,14 @@ Validate md5
 var md5Hash = "0cbc6611f5540bd0809a388dc95a615b";
 var result = EasyEncryption.MD5.IsValidMD5(md5Hash);
 ```
-##SHA
+## SHA
 
-###SHA1
+### SHA1
 ```cs
 var text = "My text";
 var result = EasyEncryption.SHA.ComputeSHA1Hash(text);
 ```
-###SHA256
+### SHA256
 ```cs
 var text = "My text";
 var result = EasyEncryption.SHA.ComputeSHA256Hash(text);
